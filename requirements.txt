@@ -1,0 +1,4 @@
+vosk==0.3.52
+sounddevice==0.4.7
+argostranslate==1.9.6
+langdetect==1.0.9
